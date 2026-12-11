@@ -1,5 +1,10 @@
 # Changelog
 
+## [Dependências: react-router 8.5.4] — 11/12/2026
+
+### Corrigido
+- `react-router` do `@bipae/erp-ui` sobe de 8.4.0 para 8.5.4. A 8.4.0 tinha duas falhas de gravidade alta (GHSA-qhgm-jj2j-75wj e a da desserialização do turbo-stream), e o `pnpm audit --prod --audit-level=high` da CI reprovava por elas. Lint, tipos, testes e build do web passam.
+
 ## [F3-26.d.CE.h Carga ajustada do RET dos atacadistas do CE] — 10/11/2026
 
 ### Adicionado

@@ -16,7 +16,7 @@
     "@bipae/ui": "workspace:*",
     "@tanstack/react-query": "^5.104.2",
     "lucide-react": "^1.55.0",
-    "react-router": "^8.4.0",
+    "react-router": "^8.5.4",
     "@bipae/pdv-ui": "workspace:*",
     "@bipae/pdv-core": "workspace:*",
     "qrcode": "^1.5.4"
