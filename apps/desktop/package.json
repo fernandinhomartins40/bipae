@@ -17,7 +17,7 @@
     "@bipae/local-db": "workspace:*",
     "@bipae/platform": "workspace:*",
     "@bipae/ui": "workspace:*",
-    "@tauri-apps/api": "^2.12.3",
+    "@tauri-apps/api": "^2.13.0",
     "@tauri-apps/plugin-process": "^2.4.0",
     "@tauri-apps/plugin-updater": "^2.13.3",
     "react": "^19.3.0",
@@ -25,7 +25,7 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.3",
-    "@tauri-apps/cli": "^2.12.2",
+    "@tauri-apps/cli": "^2.13.1",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^6.1.2",
