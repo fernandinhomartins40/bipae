@@ -1,5 +1,10 @@
 # Changelog
 
+## [Conector do painel Fuse Control] — 25/12/2026
+
+### Adicionado
+- O painel Fuse Control passa a ler e administrar o Bipaê por chamadas assinadas em `/v1/fuse-admin/v1`: saúde, métricas, clientes, assinaturas e todas as funções do painel super admin. O que for feito por lá entra na mesma auditoria da plataforma. Sem `FUSE_ADMIN_KEY` o conector não existe (404). O painel super admin do Bipaê continua igual.
+
 ## [Dependências: react-router 8.5.4] — 11/12/2026
 
 ### Corrigido

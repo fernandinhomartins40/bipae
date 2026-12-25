@@ -29,6 +29,8 @@ import { BillingService } from './modules/billing/billing.service';
 import { AdminAuthController } from './modules/admin/admin-auth.controller';
 import { AdminAuthService } from './modules/admin/admin-auth.service';
 import { AdminController } from './modules/admin/admin.controller';
+import { FuseAdminController, FusePanelController } from './modules/admin/fuse-admin.controller';
+import { FuseAdminGuard, FusePanelAdminGuard } from './modules/admin/fuse-admin.guard';
 import { AdminBillingService } from './modules/admin/admin-billing.service';
 import { AdminPlatformService } from './modules/admin/admin-platform.service';
 import { AdminTenantsService } from './modules/admin/admin-tenants.service';
@@ -288,6 +290,8 @@ class AppModule {
         BillingController,
         AdminAuthController,
         AdminController,
+        FuseAdminController,
+        FusePanelController,
         DownloadsController,
         FiscalController,
         PurchasesController,
@@ -406,6 +410,8 @@ class AppModule {
         DataExportService,
         PlatformAuditService,
         PlatformGuard,
+        FuseAdminGuard,
+        FusePanelAdminGuard,
         AdminAuthService,
         AdminTenantsService,
         AdminPlatformService,

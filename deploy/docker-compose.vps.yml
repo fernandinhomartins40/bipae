@@ -83,6 +83,8 @@ services:
       # Assistente de IA (F6-07): sem AI_API_KEY no .env da VPS (item E13), "falta configurar".
       AI_API_KEY: ${AI_API_KEY:-}
       AI_MODEL: ${AI_MODEL:-claude-sonnet-5-5}
+      # Painel Fuse Control: sem FUSE_ADMIN_KEY no .env da VPS, o conector responde 404.
+      FUSE_ADMIN_KEY: ${FUSE_ADMIN_KEY:-}
       APP_PUBLIC_URL: https://www.bipae.com.br/app
       MERCADOFLOW_TERMS_URL: ${MERCADOFLOW_TERMS_URL:-}
     depends_on:

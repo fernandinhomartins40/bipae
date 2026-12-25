@@ -123,6 +123,8 @@ const envSchema = z.object({
     .transform((v) => v === 'true'),
   /** GitHub "owner/repo" whose public Releases carry the desktop installers ('' disables). */
   DESKTOP_RELEASES_REPO: z.string().default('fernandinhomartins40/bipae'),
+  /** Painel Fuse Control: chave das chamadas assinadas (32+ caracteres). Sem ela, o conector responde 404. */
+  FUSE_ADMIN_KEY: z.string().optional(),
   /** Bipaê staff must enable 2FA before using the admin panel (always true in production). */
   PLATFORM_REQUIRE_TOTP: z
     .enum(['true', 'false'])
